@@ -19,9 +19,6 @@ public class MovieWatchlist {
             System.out.println("3. Give a movie a rating");
             System.out.print("> ");
 
-
-
-
             System.out.print("> ");
             int choice = scanner.nextInt();
             scanner.nextLine(); // clear ENTER
